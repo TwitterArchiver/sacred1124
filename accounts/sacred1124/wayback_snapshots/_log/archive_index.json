@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T16:50:57",
+  "last_updated": "2026-12-12T16:51:10",
   "html": {
     "https://web.archive.org/web/20260513052952if_/https://twitter.com/sacred1124/status/2054433928245895495": {
       "status": "done",
@@ -2626,10 +2626,11 @@
       "last_updated": "2026-10-12T22:12:16"
     },
     "https://pbs.twimg.com/profile_images/2110346088926552064/e0iPheO8_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261014123352_twitter_com_sacred1124_status_2110348362654613747.json"
-      ]
+      ],
+      "last_updated": "2026-12-12T16:51:10"
     }
   },
   "media": {
@@ -5161,7 +5162,7 @@
       "last_updated": "2026-12-12T16:50:00"
     },
     "20261014123352_twitter_com_sacred1124_status_2110348362654613747.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -5169,7 +5170,7 @@
           "https://pbs.twimg.com/profile_images/2110346088926552064/e0iPheO8_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-12T16:50:51"
+      "last_updated": "2026-12-12T16:51:10"
     }
   }
 }
